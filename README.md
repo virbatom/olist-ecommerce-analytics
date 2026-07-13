@@ -45,8 +45,7 @@ Data model: [powerbi/screenshots/data_model.png](powerbi/screenshots/data_model.
 │   └── processed/                  # small lookup/summary outputs (tracked)
 ├── powerbi/
 │   ├── Olist_Project.pbix          # Power BI report
-│   ├── screenshots/                # dashboard pages + data model
-│   └── TRANSLATION_GUIDE.md        # SK → EN label mapping for the dashboard
+│   └── screenshots/                # dashboard pages + data model
 └── requirements.txt
 ```
 
@@ -57,8 +56,6 @@ Data model: [powerbi/screenshots/data_model.png](powerbi/screenshots/data_model.
 3. Run `notebooks/01_data_preparation.ipynb` — regenerates all processed outputs, including the large `orders_master.csv` and `ds_matrix.csv` (excluded from the repo for size).
 4. Run `notebooks/02_data_mining.ipynb` for the mining and modelling part.
 5. Open `powerbi/Olist_Project.pbix` in Power BI Desktop (data source: `data/processed/`).
-
-*The Power BI dashboard labels are currently in Slovak — [`powerbi/TRANSLATION_GUIDE.md`](powerbi/TRANSLATION_GUIDE.md) contains the full English mapping for renaming in Power BI Desktop.*
 
 ## Tech stack
 

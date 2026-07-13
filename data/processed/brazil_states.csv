@@ -1,0 +1,28 @@
+state_code,state_name,state_name_br,region,state_lat,state_lng
+AC,Acre,Acre,Norte,-8.77,-70.55
+AL,Alagoas,Alagoas,Nordeste,-9.71,-35.73
+AP,Amapa,Amapá,Norte,1.41,-51.77
+AM,Amazonas,Amazonas,Norte,-3.07,-61.66
+BA,Bahia,Bahia,Nordeste,-12.96,-38.51
+CE,Ceara,Ceará,Nordeste,-3.71,-38.54
+DF,Distrito Federal,Distrito Federal,Centro-Oeste,-15.83,-47.86
+ES,Espirito Santo,Espírito Santo,Sudeste,-19.19,-40.34
+GO,Goias,Goiás,Centro-Oeste,-16.64,-49.31
+MA,Maranhao,Maranhão,Nordeste,-2.55,-44.30
+MT,Mato Grosso,Mato Grosso,Centro-Oeste,-12.64,-55.42
+MS,Mato Grosso do Sul,Mato Grosso do Sul,Centro-Oeste,-20.51,-54.54
+MG,Minas Gerais,Minas Gerais,Sudeste,-18.10,-44.38
+PA,Para,Pará,Norte,-5.53,-52.29
+PB,Paraiba,Paraíba,Nordeste,-7.06,-35.55
+PR,Parana,Paraná,Sul,-24.89,-51.55
+PE,Pernambuco,Pernambuco,Nordeste,-8.28,-35.07
+PI,Piaui,Piauí,Nordeste,-8.28,-43.68
+RJ,Rio de Janeiro,Rio de Janeiro,Sudeste,-22.84,-43.15
+RN,Rio Grande do Norte,Rio Grande do Norte,Nordeste,-5.22,-36.52
+RS,Rio Grande do Sul,Rio Grande do Sul,Sul,-30.01,-51.22
+RO,Rondonia,Rondônia,Norte,-11.22,-62.80
+RR,Roraima,Roraima,Norte,1.99,-61.33
+SC,Santa Catarina,Santa Catarina,Sul,-27.33,-49.44
+SP,Sao Paulo,São Paulo,Sudeste,-23.55,-46.64
+SE,Sergipe,Sergipe,Nordeste,-10.95,-37.07
+TO,Tocantins,Tocantins,Norte,-10.25,-48.32

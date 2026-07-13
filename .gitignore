@@ -1,0 +1,17 @@
+# Raw data — download from Kaggle (see README)
+data/raw/*
+!data/raw/.gitkeep
+
+# Large generated outputs — regenerate via notebooks/01_data_preparation.ipynb
+data/processed/orders_master.csv
+data/processed/ds_matrix.csv
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS
+Thumbs.db
+.DS_Store
